@@ -1,0 +1,10 @@
+{
+  "name": "Project Facile Documentation",
+  "title": "Project Facile Documentation",
+  "description": "Documentation for Project Facile - a complete CIAM configuration using PingIdentity software and services",
+  "url": "https://cprice-ping.github.io/Facile-Documentation",
+  "author": "Chris Price",
+  "lang": "en",
+  "favicon": "/public/facile_logo.png",
+  "ogImage": "/public/facile-architecture.png"
+}

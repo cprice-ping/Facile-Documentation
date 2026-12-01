@@ -4,16 +4,14 @@
   "description": "Documentation for Project Facile",
   "scripts": {
     "start": "eleventy --serve",
-    "build": "NODE_ENV=production eleventy",
-    "build-ghpages": "npx @11ty/eleventy --pathprefix=/Facile-Documentation"
+    "build": "eleventy"
   },
   "dependencies": {
-    "eleventy-plugin-seo": "^0.5.2",
-    "luxon": "^3.5.0",
-    "@11ty/eleventy-navigation": "^0.3.5"
+    "@11ty/eleventy-navigation": "^1.0.5",
+    "luxon": "^3.7.2"
   },
   "devDependencies": {
-    "@11ty/eleventy": "^0.11.1"
+    "@11ty/eleventy": "^3.1.8"
   },
   "engines": {
     "node": ">=18"

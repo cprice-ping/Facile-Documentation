@@ -1,5 +1,6 @@
 ---
-layout: layouts/facile-releases-chart.njk
+layout: layouts/facile-release-list.njk
+releaseCollection: chart
 title: Release Notes - Chart
 eleventyNavigation:
   key: Chart

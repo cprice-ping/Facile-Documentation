@@ -1,33 +1,19 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    
-    {# This is the base template for the site–other templates extend this one #}
-    
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="Project Facile documentation" />
-    
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css">
-    <link rel="icon" href="https://www.pingidentity.com/etc.clientlibs/settings/wcm/designs/pic6/assets/resources/images/favicon-new.png">
-    <link rel="stylesheet" type="text/css" href="{{ '/public/welcome-modern.css' | url }}" />
-    {% seo "" %}
+    {# This is the base template for the site — other templates extend this one #}
+    {% include "partials/head.njk" %}
   </head>
   <body>
-  <main>
-    <div class="modern-topbar">
-      <div class="topbar-container">
-        <img id='topBarLogo'
-          src="{{ '/public/facile_logo.png' | url }}"
-          alt="Project Facile Logo"
-        />
-        <span class="topbar-title">{{ title }}</span>
+    <main>
+      <div class="modern-topbar">
+        <div class="topbar-container">
+          <img id="topBarLogo" src="/public/facile_logo.png" alt="Project Facile Logo" />
+          <span class="topbar-title">{{ title }}</span>
+        </div>
       </div>
-    </div>
-  
-    {{ content | safe }}
-    
-  </main>  
+
+      {{ content | safe }}
+    </main>
   </body>
 </html>
