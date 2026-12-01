@@ -34,7 +34,7 @@ with the results of the SK flow delivering data in the `additionalProperties` cl
 
 The UX Flow is `CP - Facile - HTML Form`
 
-![Sample Flow](https://cdn.glitch.me/6f32d434-43ae-4e29-b7fe-c327613b6a03%2FSingularKeyFlow%202.png?v=1637295260902#flow)
+![Singular Key sample flow: a Variables node feeding a custom HTML form whose actions branch to checkUsernamePassword or initiatePasswordChange REST calls, ending in a JSON success response or custom error screens](/public/singular-key-flow.png#flow)
 
 #### General Flows
 

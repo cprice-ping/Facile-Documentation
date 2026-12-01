@@ -25,4 +25,4 @@ integration of that library is not trivial)
 * [Technical](tech)
 * [Non-Technical](non-tech)
 
-![PingOneIntegration](https://cdn.glitch.com/6f32d434-43ae-4e29-b7fe-c327613b6a03%2FPing%20Solutions%20-%20Development.png?v=1632165256255)
+![PingOne integration progression: from a customer-hosted application through development stages from Simple to Complex, with UX presentation options per stage above a shared base of OIDC, token handling, session management, and custom domain/CORS functions](/public/pingone-integration.png)
