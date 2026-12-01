@@ -158,6 +158,12 @@ body {
   padding-left: 0.75rem;
 }
 
+.modern-card nav a.nav-active {
+  color: var(--primary-color);
+  font-weight: 600;
+  background: var(--bg-light);
+}
+
 /* Modern Card Styles */
 .modern-card {
   background: white;
