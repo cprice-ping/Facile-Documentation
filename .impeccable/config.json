@@ -4,19 +4,22 @@
     "ignoreFiles": [],
     "ignoreValues": [
       {
-        "rule": "overused-font",
-        "value": "inter",
-        "createdAt": "2026-12-01T18:41:27.299Z",
-        "reason": "Pre-existing docs-site typography (predates session); Inter is an intentional, legible choice for a Ping Identity internal docs theme"
-      },
-      {
         "rule": "side-tab",
         "value": "*",
         "files": [
-          "src/public/welcome-modern.css"
+          "src/public/facile-docs.css"
         ],
-        "createdAt": "2026-12-01T18:41:27.499Z",
-        "reason": "Standard docs blockquote pattern (left accent border + tint), intentional in this documentation theme"
+        "createdAt": "2026-12-01T19:03:23.443Z",
+        "reason": "Blockquote crimson left rail is the Andon Board paper-note/margin-note pattern documented in DESIGN.md; user confirmed full reskin onto this world 2026-12-01"
+      },
+      {
+        "rule": "border-accent-on-rounded",
+        "value": "*",
+        "files": [
+          "src/public/facile-docs.css"
+        ],
+        "createdAt": "2026-12-01T19:03:23.340Z",
+        "reason": "4px crimson top rail on 6px-radius lane card is the Andon Board world signature, shipped verbatim from the Deployer's committed facile.css/DESIGN.md; user confirmed full reskin onto this world 2026-12-01"
       }
     ]
   }

@@ -9,7 +9,7 @@ eleventyNavigation:
 
 Automatic deployment does a complete Fullstack implementation of the CIAM configuration with no prior understanding of DevOps.
 
-![Auto Deployment Screen](https://cdn.glitch.com/6f32d434-43ae-4e29-b7fe-c327613b6a03%2FFacile%20-%20Auto.png?v=1627398290120)
+![Facile Deployer step 1: PingOne Credentials form with Admin User API URL, Admin Worker App client ID and secret fields, environment name, and the Deploy button](/public/deployer-step1-credentials.png)
 
 ### Deployment Flow:
 

@@ -10,7 +10,7 @@ eleventyNavigation:
 Bespoke deployment provides a `values.yaml` file that contains everything that's needed to **manually** deploy the Facile chart.
 The Step 2 form allows for the customization of the deployment and associated Use Case configuration.
 
-![Facile Bespoke](https://cdn.glitch.com/6f32d434-43ae-4e29-b7fe-c327613b6a03%2FFacile%20-%20Bespoke.png?v=1627398553555)
+![Facile Deployer step 2: Choose Options form with checkboxes for PingFederate authN policies, PingDirectory use cases, PingVerify, PingAccess, and PingAuthorize, and the Initialize and Download button](/public/deployer-step2-options.png)
 
 ### Manual Helm deployment
 

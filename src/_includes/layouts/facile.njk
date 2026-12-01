@@ -1,30 +1,21 @@
 ---
 layout: layouts/facile-base.njk
-templateClass: tmpl-home
 ---
 
-{# Most pages use this to display the navigation bar #}
+{# Documentation layout: manual (nav) lane left, content lane right #}
 
-<div class="content-container">
-  <div class="row g-4">
-    <div class="col-lg-4 col-md-5">
-      <div class="modern-card sticky-nav">
-        <div class="modern-card-header">
-          Contents
-        </div>
-        <div class="modern-card-body">
-          <nav>
-            {{ collections.all | eleventyNavigation | eleventyNavigationToHtml({ activeKey: eleventyNavigation.key, activeAnchorClass: "nav-active" }) | safe }}
-          </nav>
-        </div>
+<div class="wrap">
+  <div class="doc-grid">
+    <aside class="lane manual-lane">
+      <div class="panel-label">
+        The Manual <span class="ok">●</span>
       </div>
-    </div>
-    <div class="col-lg-8 col-md-7">
-      <div class="modern-card">
-        <div class="modern-card-body">
-          {{ content | safe }}
-        </div>
-      </div>    
-    </div>
+      <nav>
+        {{ collections.all | eleventyNavigation | eleventyNavigationToHtml({ activeKey: eleventyNavigation.key, activeAnchorClass: "nav-active" }) | safe }}
+      </nav>
+    </aside>
+    <article class="lane doc-lane">
+      {{ content | safe }}
+    </article>
   </div>
 </div>

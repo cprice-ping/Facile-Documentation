@@ -4,21 +4,11 @@ layout: layouts/facile.njk
 
 {# Lists all entries in the collection named by `releaseCollection` in the page's front matter #}
 
-<div class="content-container">
-  <div class="row g-4">
-    <div class="col-lg-8 col-md-7">
-      <div class="modern-card">
-        <div class="modern-card-body">
-          <ul class="release-list">
-            {%- for release in collections[releaseCollection] -%}
-            <li>
-              <a href="{{ release.url }}">{{ release.data.title }}</a>
-              <span class="release-date">{{ release.data.page.date | htmlDateString }}</span>
-            </li>
-            {%- endfor -%}
-          </ul>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
+<ul class="release-list">
+  {%- for release in collections[releaseCollection] -%}
+  <li>
+    <a href="{{ release.url }}">{{ release.data.title }}</a>
+    <span class="release-date">{{ release.data.page.date | htmlDateString }}</span>
+  </li>
+  {%- endfor -%}
+</ul>

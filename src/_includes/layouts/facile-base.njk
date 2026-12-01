@@ -5,14 +5,15 @@
     {% include "partials/head.njk" %}
   </head>
   <body>
-    <main>
-      <div class="modern-topbar">
-        <div class="topbar-container">
-          <img id="topBarLogo" src="/public/facile_logo.png" alt="Project Facile Logo" />
-          <span class="topbar-title">{{ title }}</span>
-        </div>
+    <header class="factory-bar">
+      <div class="brandmark">
+        <a class="badge-f" href="/" aria-label="Facile home">F</a>
+        <a class="wordmark" href="/">FACILE</a>
       </div>
+      <div class="bar-page">{{ title }} <b>— DOCS</b></div>
+    </header>
 
+    <main>
       {{ content | safe }}
     </main>
   </body>
