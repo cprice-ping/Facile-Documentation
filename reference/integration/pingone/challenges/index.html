@@ -55,6 +55,10 @@
       <div class="panel-label">
         The Manual <span class="ok">●</span>
       </div>
+      <search class="doc-search">
+        <input id="search-input" type="search" placeholder="Search the manual…" aria-label="Search the documentation">
+      </search>
+      <div id="search-results" class="search-results" hidden=""></div>
       <nav>
         <ul><li><a href="/Facile-Documentation/">Home</a></li>
 <li><a href="/Facile-Documentation/deployment/">Deployment</a><ul><li><a href="/Facile-Documentation/deployment/pingone/">PingOne Config</a></li>
@@ -78,10 +82,18 @@
 <li><a href="/Facile-Documentation/tools/release-logs/">Release Logs</a></li>
 <li><a href="/Facile-Documentation/tools/decoder/">Decoder</a></li>
 <li><a href="/Facile-Documentation/tools/utile/">Directory Utility</a></li>
-<li><a href="/Facile-Documentation/tools/smtp/">Outbound SMTP</a></li>
 <li><a href="/Facile-Documentation/tools/widget-flow/">Widget - Flow</a></li>
 <li><a href="/Facile-Documentation/tools/widget-redirectless/">Widget - Redirectless</a></li></ul></li>
-<li><a href="/Facile-Documentation/reference/">Reference</a><ul><li><a href="/Facile-Documentation/reference/integration/">Integration</a><ul><li><a href="/Facile-Documentation/reference/integration/pingone/">PingOne</a><ul><li><a href="/Facile-Documentation/reference/integration/pingone/challenges/" class="nav-active">Challenges</a></li>
+<li><a href="/Facile-Documentation/reference/">Reference</a><ul><li><a href="/Facile-Documentation/reference/architecture/">Architecture</a><ul><li><a href="/Facile-Documentation/reference/architecture/deployer/">Deployer</a></li>
+<li><a href="/Facile-Documentation/reference/architecture/helm-chart/">Helm Chart</a></li>
+<li><a href="/Facile-Documentation/reference/architecture/server-profiles/">Server Profiles</a></li>
+<li><a href="/Facile-Documentation/reference/architecture/postman-collections/">Postman</a></li>
+<li><a href="/Facile-Documentation/reference/architecture/gh-actions/">GH Actions</a></li>
+<li><a href="/Facile-Documentation/reference/architecture/shared-apps/">Shared Apps</a></li>
+<li><a href="/Facile-Documentation/reference/architecture/deployed-apps/">Deployed Apps</a></li>
+<li><a href="/Facile-Documentation/reference/architecture/pingconfigurator/">PingConfigurator</a></li>
+<li><a href="/Facile-Documentation/reference/architecture/maintainer-guide/">Maintainer Guide</a></li></ul></li>
+<li><a href="/Facile-Documentation/reference/integration/">Integration</a><ul><li><a href="/Facile-Documentation/reference/integration/pingone/">PingOne</a><ul><li><a href="/Facile-Documentation/reference/integration/pingone/challenges/" class="nav-active">Challenges</a></li>
 <li><a href="/Facile-Documentation/reference/integration/pingone/tech/">Technical</a></li>
 <li><a href="/Facile-Documentation/reference/integration/pingone/non-tech/">Non-Technical</a></li></ul></li></ul></li>
 <li><a href="/Facile-Documentation/reference/release-notes/">Release Notes</a><ul><li><a href="/Facile-Documentation/reference/release-chart/">Chart</a></li>
@@ -161,6 +173,39 @@
     </article>
   </div>
 </div>
+
+
+<script type="module" data-pagefind-src="/Facile-Documentation/">
+  const root = (document.querySelector("script[data-pagefind-src]") || {}).dataset?.pagefindSrc;
+  const input = document.getElementById("search-input");
+  const results = document.getElementById("search-results");
+  if (input && results && root) {
+    try {
+      const pagefind = await import(`${root}pagefind/pagefind.js`);
+      pagefind.options({ baseUrl: root });
+      let debounce;
+      input.addEventListener("input", () => {
+        clearTimeout(debounce);
+        debounce = setTimeout(async () => {
+          const query = input.value.trim();
+          if (!query) {
+            results.hidden = true;
+            results.innerHTML = "";
+            return;
+          }
+          const search = await pagefind.search(query);
+          const shown = await Promise.all(search.results.slice(0, 8).map(r => r.data()));
+          results.hidden = false;
+          results.innerHTML = shown.map(r =>
+            `<a class="search-hit" href="${r.url}"><span class="search-hit-title">${r.meta?.title ?? "Page"}</span>${r.excerpt}</a>`
+          ).join("") || `<p class="search-empty">No matches — try another term.</p>`;
+        }, 120);
+      });
+    } catch {
+      // search index not built (dev mode) — leave nav only
+    }
+  }
+</script>
 
     </main>
   </body>

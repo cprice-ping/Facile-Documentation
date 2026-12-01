@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    
+    
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Deployed Apps - Project Facile Documentation</title>
+<meta name="description" content="Documentation for Project Facile - a complete CIAM configuration using PingIdentity software and services">
+<meta name="author" content="Chris Price">
+<meta name="generator" content="Eleventy v3.1.8">
+
+
+<meta property="og:site_name" content="Project Facile Documentation">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Deployed Apps - Project Facile Documentation">
+<meta property="og:description" content="Documentation for Project Facile - a complete CIAM configuration using PingIdentity software and services">
+<meta property="og:url" content="https://cprice-ping.github.io/Facile-Documentation/reference/architecture/deployed-apps/">
+<meta property="og:image" content="https://cprice-ping.github.io/Facile-Documentation/public/facile-architecture.png">
+
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Deployed Apps - Project Facile Documentation">
+<meta name="twitter:description" content="Documentation for Project Facile - a complete CIAM configuration using PingIdentity software and services">
+<meta name="twitter:image" content="https://cprice-ping.github.io/Facile-Documentation/public/facile-architecture.png">
+
+<link rel="canonical" href="https://cprice-ping.github.io/Facile-Documentation/reference/architecture/deployed-apps/">
+<link rel="icon" type="image/png" href="/Facile-Documentation/public/facile_logo.png">
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" type="text/css" href="/Facile-Documentation/public/facile-docs.css">
+
+  </head>
+  <body>
+    <header class="factory-bar">
+      <div class="brandmark">
+        <a class="badge-f" href="/Facile-Documentation/" aria-label="Facile home">F</a>
+        <a class="wordmark" href="/Facile-Documentation/">FACILE</a>
+      </div>
+      <div class="bar-page">Deployed Apps <b>— DOCS</b></div>
+    </header>
+
+    <main>
+      
+
+
+<div class="wrap">
+  <div class="doc-grid">
+    <aside class="lane manual-lane">
+      <div class="panel-label">
+        The Manual <span class="ok">●</span>
+      </div>
+      <search class="doc-search">
+        <input id="search-input" type="search" placeholder="Search the manual…" aria-label="Search the documentation">
+      </search>
+      <div id="search-results" class="search-results" hidden=""></div>
+      <nav>
+        <ul><li><a href="/Facile-Documentation/">Home</a></li>
+<li><a href="/Facile-Documentation/deployment/">Deployment</a><ul><li><a href="/Facile-Documentation/deployment/pingone/">PingOne Config</a></li>
+<li><a href="/Facile-Documentation/deployment/auto/">Automatic</a></li>
+<li><a href="/Facile-Documentation/deployment/bespoke/">Bespoke</a></li></ul></li>
+<li><a href="/Facile-Documentation/use-cases/">Use Cases</a><ul><li><a href="/Facile-Documentation/use-cases/access/">Access</a><ul><li><a href="/Facile-Documentation/use-cases/access/headers/">Headers</a></li>
+<li><a href="/Facile-Documentation/use-cases/access/spa/">Single Page App</a></li>
+<li><a href="/Facile-Documentation/use-cases/access/consent-mgmt/">Consent Management</a></li>
+<li><a href="/Facile-Documentation/use-cases/access/consent-enforce/">Consent Enforcement</a></li></ul></li>
+<li><a href="/Facile-Documentation/use-cases/authn/">Authentication</a><ul><li><a href="/Facile-Documentation/use-cases/authn/simple/">Simple</a></li>
+<li><a href="/Facile-Documentation/use-cases/authn/risk-mfa/">Risk \ MFA</a></li>
+<li><a href="/Facile-Documentation/use-cases/authn/passwordless/">Passwordless</a></li>
+<li><a href="/Facile-Documentation/use-cases/authn/id-verify/">ID Verification</a></li>
+<li><a href="/Facile-Documentation/use-cases/authn/authn-api/">Authentication API</a></li>
+<li><a href="/Facile-Documentation/use-cases/authn/orchestration/">Orchestration</a></li></ul></li>
+<li><a href="/Facile-Documentation/use-cases/neo/">Neo</a><ul><li><a href="/Facile-Documentation/use-cases/neo/davinciflow/">Davinci Flow</a></li>
+<li><a href="/Facile-Documentation/use-cases/neo/credentials/">Credential Demo Setup</a></li></ul></li></ul></li>
+<li><a href="/Facile-Documentation/tools/">Tools</a><ul><li><a href="/Facile-Documentation/tools/admin/">Admin Consoles</a></li>
+<li><a href="/Facile-Documentation/tools/dashboard/">Dashboard</a></li>
+<li><a href="/Facile-Documentation/tools/deployer/">Deployer</a></li>
+<li><a href="/Facile-Documentation/tools/release-logs/">Release Logs</a></li>
+<li><a href="/Facile-Documentation/tools/decoder/">Decoder</a></li>
+<li><a href="/Facile-Documentation/tools/utile/">Directory Utility</a></li>
+<li><a href="/Facile-Documentation/tools/widget-flow/">Widget - Flow</a></li>
+<li><a href="/Facile-Documentation/tools/widget-redirectless/">Widget - Redirectless</a></li></ul></li>
+<li><a href="/Facile-Documentation/reference/">Reference</a><ul><li><a href="/Facile-Documentation/reference/architecture/">Architecture</a><ul><li><a href="/Facile-Documentation/reference/architecture/deployer/">Deployer</a></li>
+<li><a href="/Facile-Documentation/reference/architecture/helm-chart/">Helm Chart</a></li>
+<li><a href="/Facile-Documentation/reference/architecture/server-profiles/">Server Profiles</a></li>
+<li><a href="/Facile-Documentation/reference/architecture/postman-collections/">Postman</a></li>
+<li><a href="/Facile-Documentation/reference/architecture/gh-actions/">GH Actions</a></li>
+<li><a href="/Facile-Documentation/reference/architecture/shared-apps/">Shared Apps</a></li>
+<li><a href="/Facile-Documentation/reference/architecture/deployed-apps/" class="nav-active">Deployed Apps</a></li>
+<li><a href="/Facile-Documentation/reference/architecture/pingconfigurator/">PingConfigurator</a></li>
+<li><a href="/Facile-Documentation/reference/architecture/maintainer-guide/">Maintainer Guide</a></li></ul></li>
+<li><a href="/Facile-Documentation/reference/integration/">Integration</a><ul><li><a href="/Facile-Documentation/reference/integration/pingone/">PingOne</a><ul><li><a href="/Facile-Documentation/reference/integration/pingone/challenges/">Challenges</a></li>
+<li><a href="/Facile-Documentation/reference/integration/pingone/tech/">Technical</a></li>
+<li><a href="/Facile-Documentation/reference/integration/pingone/non-tech/">Non-Technical</a></li></ul></li></ul></li>
+<li><a href="/Facile-Documentation/reference/release-notes/">Release Notes</a><ul><li><a href="/Facile-Documentation/reference/release-chart/">Chart</a></li>
+<li><a href="/Facile-Documentation/reference/release-repo/">GH Repo</a></li>
+<li><a href="/Facile-Documentation/reference/release-postman/">Postman</a></li></ul></li></ul></li></ul>
+      </nav>
+    </aside>
+    <article class="lane doc-lane">
+      <p><strong>Repo:</strong> <a href="https://github.com/cprice-ping/Facile-Apps">Facile-Apps</a> - apps that run <em>inside</em> each release, deployed by the <a href="/Facile-Documentation/reference/architecture/helm-chart/">Helm Chart</a> as the <code>{releaseName}-facile-apps</code> pod (image <code>pricecs/facile-apps:latest</code>).</p>
+<p>The container is release-aware: the chart sets <code>RELEASENAME</code>, and its ServiceAccount (<code>{releaseName}-facile-apps</code>) gets read-only <code>pods get/list</code> + <code>pods/log get</code> RBAC from <code>rbac-facile-apps.yaml</code> (chart 0.6.17+).</p>
+<h2>What's in it</h2>
+<table>
+<thead>
+<tr>
+<th>App</th>
+<th>Path</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PF Widget</td>
+<td><code>/widget/redirect</code>, <code>/widget/redirectless</code></td>
+<td>PingFed AuthN Widget in both modes</td>
+</tr>
+<tr>
+<td>PingOne Protect</td>
+<td><code>/protect</code></td>
+<td>Server-side Puppeteer bot hitting the PF login - shows Protect captcha injection working (or not)</td>
+</tr>
+<tr>
+<td>Pod Log Viewer</td>
+<td><code>/logs</code></td>
+<td>Live pod \ container log viewer - authenticates to the k8s API with its own ServiceAccount token</td>
+</tr>
+<tr>
+<td>CIMD</td>
+<td><code>/cimd-demo</code>, <code>/callback</code></td>
+<td>Client ID Metadata Document demo for the Agentic use case (config comes from the chart's <code>configmap-cimd.yaml</code>)</td>
+</tr>
+<tr>
+<td>Token Exchange</td>
+<td><code>/token-exchange</code></td>
+<td>RFC 8693 on-behalf-of delegation demo</td>
+</tr>
+</tbody>
+</table>
+<h2>The log viewer</h2>
+<p><code>/logs</code> lists the pods in the release's own namespace and can live-follow any container - it's the machine output panel of the Andon Board for a running release. No extra setup is needed as long as the chart is at 0.6.17+; without the RBAC binding the API returns 403.</p>
+<h2>Building the image</h2>
+<pre class="language-bash"><code class="language-bash"><span class="token builtin class-name">cd</span> apps
+<span class="token function">docker</span> build <span class="token parameter variable">-t</span> pricecs/facile-apps:latest <span class="token builtin class-name">.</span>
+<span class="token function">docker</span> push pricecs/facile-apps:latest</code></pre>
+<p>The chart pulls <code>:latest</code> with <code>imagePullPolicy: Always</code>, so a push makes the next deploy pick it up. Running pods keep the old image until restarted.</p>
+
+    </article>
+  </div>
+</div>
+
+
+<script type="module" data-pagefind-src="/Facile-Documentation/">
+  const root = (document.querySelector("script[data-pagefind-src]") || {}).dataset?.pagefindSrc;
+  const input = document.getElementById("search-input");
+  const results = document.getElementById("search-results");
+  if (input && results && root) {
+    try {
+      const pagefind = await import(`${root}pagefind/pagefind.js`);
+      pagefind.options({ baseUrl: root });
+      let debounce;
+      input.addEventListener("input", () => {
+        clearTimeout(debounce);
+        debounce = setTimeout(async () => {
+          const query = input.value.trim();
+          if (!query) {
+            results.hidden = true;
+            results.innerHTML = "";
+            return;
+          }
+          const search = await pagefind.search(query);
+          const shown = await Promise.all(search.results.slice(0, 8).map(r => r.data()));
+          results.hidden = false;
+          results.innerHTML = shown.map(r =>
+            `<a class="search-hit" href="${r.url}"><span class="search-hit-title">${r.meta?.title ?? "Page"}</span>${r.excerpt}</a>`
+          ).join("") || `<p class="search-empty">No matches — try another term.</p>`;
+        }, 120);
+      });
+    } catch {
+      // search index not built (dev mode) — leave nav only
+    }
+  }
+</script>
+
+    </main>
+  </body>
+</html>

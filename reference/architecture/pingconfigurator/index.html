@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    
+    
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>PingConfigurator - Project Facile Documentation</title>
+<meta name="description" content="Documentation for Project Facile - a complete CIAM configuration using PingIdentity software and services">
+<meta name="author" content="Chris Price">
+<meta name="generator" content="Eleventy v3.1.8">
+
+
+<meta property="og:site_name" content="Project Facile Documentation">
+<meta property="og:type" content="website">
+<meta property="og:title" content="PingConfigurator - Project Facile Documentation">
+<meta property="og:description" content="Documentation for Project Facile - a complete CIAM configuration using PingIdentity software and services">
+<meta property="og:url" content="https://cprice-ping.github.io/Facile-Documentation/reference/architecture/pingconfigurator/">
+<meta property="og:image" content="https://cprice-ping.github.io/Facile-Documentation/public/facile-architecture.png">
+
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PingConfigurator - Project Facile Documentation">
+<meta name="twitter:description" content="Documentation for Project Facile - a complete CIAM configuration using PingIdentity software and services">
+<meta name="twitter:image" content="https://cprice-ping.github.io/Facile-Documentation/public/facile-architecture.png">
+
+<link rel="canonical" href="https://cprice-ping.github.io/Facile-Documentation/reference/architecture/pingconfigurator/">
+<link rel="icon" type="image/png" href="/Facile-Documentation/public/facile_logo.png">
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" type="text/css" href="/Facile-Documentation/public/facile-docs.css">
+
+  </head>
+  <body>
+    <header class="factory-bar">
+      <div class="brandmark">
+        <a class="badge-f" href="/Facile-Documentation/" aria-label="Facile home">F</a>
+        <a class="wordmark" href="/Facile-Documentation/">FACILE</a>
+      </div>
+      <div class="bar-page">PingConfigurator <b>— DOCS</b></div>
+    </header>
+
+    <main>
+      
+
+
+<div class="wrap">
+  <div class="doc-grid">
+    <aside class="lane manual-lane">
+      <div class="panel-label">
+        The Manual <span class="ok">●</span>
+      </div>
+      <search class="doc-search">
+        <input id="search-input" type="search" placeholder="Search the manual…" aria-label="Search the documentation">
+      </search>
+      <div id="search-results" class="search-results" hidden=""></div>
+      <nav>
+        <ul><li><a href="/Facile-Documentation/">Home</a></li>
+<li><a href="/Facile-Documentation/deployment/">Deployment</a><ul><li><a href="/Facile-Documentation/deployment/pingone/">PingOne Config</a></li>
+<li><a href="/Facile-Documentation/deployment/auto/">Automatic</a></li>
+<li><a href="/Facile-Documentation/deployment/bespoke/">Bespoke</a></li></ul></li>
+<li><a href="/Facile-Documentation/use-cases/">Use Cases</a><ul><li><a href="/Facile-Documentation/use-cases/access/">Access</a><ul><li><a href="/Facile-Documentation/use-cases/access/headers/">Headers</a></li>
+<li><a href="/Facile-Documentation/use-cases/access/spa/">Single Page App</a></li>
+<li><a href="/Facile-Documentation/use-cases/access/consent-mgmt/">Consent Management</a></li>
+<li><a href="/Facile-Documentation/use-cases/access/consent-enforce/">Consent Enforcement</a></li></ul></li>
+<li><a href="/Facile-Documentation/use-cases/authn/">Authentication</a><ul><li><a href="/Facile-Documentation/use-cases/authn/simple/">Simple</a></li>
+<li><a href="/Facile-Documentation/use-cases/authn/risk-mfa/">Risk \ MFA</a></li>
+<li><a href="/Facile-Documentation/use-cases/authn/passwordless/">Passwordless</a></li>
+<li><a href="/Facile-Documentation/use-cases/authn/id-verify/">ID Verification</a></li>
+<li><a href="/Facile-Documentation/use-cases/authn/authn-api/">Authentication API</a></li>
+<li><a href="/Facile-Documentation/use-cases/authn/orchestration/">Orchestration</a></li></ul></li>
+<li><a href="/Facile-Documentation/use-cases/neo/">Neo</a><ul><li><a href="/Facile-Documentation/use-cases/neo/davinciflow/">Davinci Flow</a></li>
+<li><a href="/Facile-Documentation/use-cases/neo/credentials/">Credential Demo Setup</a></li></ul></li></ul></li>
+<li><a href="/Facile-Documentation/tools/">Tools</a><ul><li><a href="/Facile-Documentation/tools/admin/">Admin Consoles</a></li>
+<li><a href="/Facile-Documentation/tools/dashboard/">Dashboard</a></li>
+<li><a href="/Facile-Documentation/tools/deployer/">Deployer</a></li>
+<li><a href="/Facile-Documentation/tools/release-logs/">Release Logs</a></li>
+<li><a href="/Facile-Documentation/tools/decoder/">Decoder</a></li>
+<li><a href="/Facile-Documentation/tools/utile/">Directory Utility</a></li>
+<li><a href="/Facile-Documentation/tools/widget-flow/">Widget - Flow</a></li>
+<li><a href="/Facile-Documentation/tools/widget-redirectless/">Widget - Redirectless</a></li></ul></li>
+<li><a href="/Facile-Documentation/reference/">Reference</a><ul><li><a href="/Facile-Documentation/reference/architecture/">Architecture</a><ul><li><a href="/Facile-Documentation/reference/architecture/deployer/">Deployer</a></li>
+<li><a href="/Facile-Documentation/reference/architecture/helm-chart/">Helm Chart</a></li>
+<li><a href="/Facile-Documentation/reference/architecture/server-profiles/">Server Profiles</a></li>
+<li><a href="/Facile-Documentation/reference/architecture/postman-collections/">Postman</a></li>
+<li><a href="/Facile-Documentation/reference/architecture/gh-actions/">GH Actions</a></li>
+<li><a href="/Facile-Documentation/reference/architecture/shared-apps/">Shared Apps</a></li>
+<li><a href="/Facile-Documentation/reference/architecture/deployed-apps/">Deployed Apps</a></li>
+<li><a href="/Facile-Documentation/reference/architecture/pingconfigurator/" class="nav-active">PingConfigurator</a></li>
+<li><a href="/Facile-Documentation/reference/architecture/maintainer-guide/">Maintainer Guide</a></li></ul></li>
+<li><a href="/Facile-Documentation/reference/integration/">Integration</a><ul><li><a href="/Facile-Documentation/reference/integration/pingone/">PingOne</a><ul><li><a href="/Facile-Documentation/reference/integration/pingone/challenges/">Challenges</a></li>
+<li><a href="/Facile-Documentation/reference/integration/pingone/tech/">Technical</a></li>
+<li><a href="/Facile-Documentation/reference/integration/pingone/non-tech/">Non-Technical</a></li></ul></li></ul></li>
+<li><a href="/Facile-Documentation/reference/release-notes/">Release Notes</a><ul><li><a href="/Facile-Documentation/reference/release-chart/">Chart</a></li>
+<li><a href="/Facile-Documentation/reference/release-repo/">GH Repo</a></li>
+<li><a href="/Facile-Documentation/reference/release-postman/">Postman</a></li></ul></li></ul></li></ul>
+      </nav>
+    </aside>
+    <article class="lane doc-lane">
+      <p><strong>Repo:</strong> <a href="https://github.com/cprice-ping/PingConfigurator">PingConfigurator</a> - the collections runner. A deliberately small Node.js app: read a comma-separated list of collection URLs from <code>COLLECTIONS</code>, run each with Newman against <code>postman_vars.json</code>, stop on first failure.</p>
+<ul>
+<li>Published as <code>pricecs/pingconfigurator:latest</code> (Dockerfile in repo)</li>
+<li>Run by the <a href="/Facile-Documentation/reference/architecture/helm-chart/">Helm Chart</a>'s post-install Job</li>
+</ul>
+<h2>Flow</h2>
+<pre class="language-bash"><code class="language-bash">COLLECTIONS <span class="token function">env</span> var <span class="token punctuation">(</span>comma-separated URLs<span class="token punctuation">)</span>
+        │
+        ▼
+   newman.run<span class="token punctuation">(</span><span class="token punctuation">)</span>  ── <span class="token keyword">for</span> each collection, <span class="token keyword">in</span> order ──┐
+        │                                           │
+        ▼                                           │
+ postman_vars.json <span class="token punctuation">(</span>mounted ConfigMap<span class="token punctuation">)</span>              │
+  - releaseName, globalPwd, ipAddress               │
+  - <span class="token function">service</span> URLs + ports <span class="token keyword">for</span> PD/PF/PA/PAZ           │
+  - PingOne details                                 │
+                                                    │
+   error → log + stop <span class="token punctuation">(</span>job fails, kubectl logs<span class="token punctuation">)</span>  ───┘</code></pre>
+<h2>Debugging a failed config run</h2>
+<p>The Job is a helm <code>post-install</code> hook with <code>before-hook-creation</code> delete policy - it stays around after completion:</p>
+<pre class="language-bash"><code class="language-bash">kubectl logs job/<span class="token punctuation">{</span>releaseName<span class="token punctuation">}</span>-pingconfig <span class="token parameter variable">-n</span> <span class="token punctuation">{</span>releaseName<span class="token punctuation">}</span></code></pre>
+<ul>
+<li>The failing collection name prints before the Newman output</li>
+<li><code>global.api.logLevel: DEBUG</code> (chart values) turns on verbose API call logging</li>
+<li>To re-run: <code>kubectl delete job {releaseName}-pingconfig</code> then <code>helm upgrade</code> (or just delete the job and let the next upgrade recreate it)</li>
+</ul>
+<h2>Environment contract</h2>
+<p><code>postman_vars.json</code> is generated by <code>configmap-postman.yaml</code> - if you add a variable to a collection, the ConfigMap template needs to provide it (or it must have a Postman default). The variables map 1:1 to what the collections reference: <code>, </code>, ``, and so on.</p>
+
+    </article>
+  </div>
+</div>
+
+
+<script type="module" data-pagefind-src="/Facile-Documentation/">
+  const root = (document.querySelector("script[data-pagefind-src]") || {}).dataset?.pagefindSrc;
+  const input = document.getElementById("search-input");
+  const results = document.getElementById("search-results");
+  if (input && results && root) {
+    try {
+      const pagefind = await import(`${root}pagefind/pagefind.js`);
+      pagefind.options({ baseUrl: root });
+      let debounce;
+      input.addEventListener("input", () => {
+        clearTimeout(debounce);
+        debounce = setTimeout(async () => {
+          const query = input.value.trim();
+          if (!query) {
+            results.hidden = true;
+            results.innerHTML = "";
+            return;
+          }
+          const search = await pagefind.search(query);
+          const shown = await Promise.all(search.results.slice(0, 8).map(r => r.data()));
+          results.hidden = false;
+          results.innerHTML = shown.map(r =>
+            `<a class="search-hit" href="${r.url}"><span class="search-hit-title">${r.meta?.title ?? "Page"}</span>${r.excerpt}</a>`
+          ).join("") || `<p class="search-empty">No matches — try another term.</p>`;
+        }, 120);
+      });
+    } catch {
+      // search index not built (dev mode) — leave nav only
+    }
+  }
+</script>
+
+    </main>
+  </body>
+</html>
