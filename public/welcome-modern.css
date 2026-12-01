@@ -415,3 +415,29 @@ blockquote {
     position: static;
   }
 }
+
+/* Release List */
+.release-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.release-list li {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem 0.5rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.release-list li:last-child {
+  border-bottom: none;
+}
+
+.release-date {
+  color: var(--text-muted);
+  font-size: 0.875rem;
+  white-space: nowrap;
+}
