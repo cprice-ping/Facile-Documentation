@@ -1,9 +1,7 @@
 ---
-layout: layouts/facile.njk
 title: Widget - Redirectless
 eleventyNavigation:
   key: Widget - Redirectless
-  parent: Tools
   order: 7
 ---
 

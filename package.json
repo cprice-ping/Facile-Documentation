@@ -4,14 +4,16 @@
   "description": "Documentation for Project Facile",
   "scripts": {
     "start": "eleventy --serve",
-    "build": "eleventy"
+    "build": "eleventy && pagefind --site build"
   },
   "dependencies": {
     "@11ty/eleventy-navigation": "^1.0.5",
     "luxon": "^3.7.2"
   },
   "devDependencies": {
-    "@11ty/eleventy": "^3.1.8"
+    "@11ty/eleventy": "^3.1.8",
+    "@11ty/eleventy-plugin-syntaxhighlight": "^5.0.2",
+    "pagefind": "^1.6.0"
   },
   "engines": {
     "node": ">=18"

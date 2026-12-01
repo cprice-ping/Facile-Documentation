@@ -1,9 +1,7 @@
 ---
-layout: layouts/facile.njk
 title: Consent Management App
 eleventyNavigation:
   key: Consent Management
-  parent: Access
   order: 3
 ---
 

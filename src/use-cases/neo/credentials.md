@@ -1,5 +1,4 @@
 ---
-layout: layouts/facile.njk
 title: Credentials
 eleventyNavigation:
   key: Credential Demo Setup

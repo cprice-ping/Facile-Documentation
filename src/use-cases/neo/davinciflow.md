@@ -1,9 +1,7 @@
 ---
-layout: layouts/facile.njk
 title: Davinci Flow
 eleventyNavigation:
   key: Davinci Flow
-  parent: Neo
   order: 2
 ---
 # Davinci Flow

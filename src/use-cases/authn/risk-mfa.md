@@ -1,9 +1,7 @@
 ---
-layout: layouts/facile.njk
 title: AuthN - Risk
 eleventyNavigation:
   key: Risk \ MFA
-  parent: Authentication
   order: 2
 ---
 
@@ -18,7 +16,7 @@ Experience showing the Device Profiling step and branching based on the PingOne 
 With PingOne MFA 1.4.1 IK, JIT enrollment has been removed (a bogus email attribute is defined in the Adapter).
 Authenticated Users will be prompted to enroll thier first (and additional) devices, including FIDO2.
 
-**Note:** FIDO2 options depend on browser support - Chrome may be the one to demo with.
+>Note: FIDO2 options depend on browser support - Chrome may be the one to demo with.
 
 #### PingOne Risk Demos
 

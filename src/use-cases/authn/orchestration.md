@@ -1,9 +1,7 @@
 ---
-layout: layouts/facile.njk
 title: AuthN - Orchestration
 eleventyNavigation:
   key: Orchestration
-  parent: Authentication
   order: 6
 ---
 

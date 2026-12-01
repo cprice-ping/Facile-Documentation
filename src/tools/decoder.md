@@ -1,9 +1,7 @@
 ---
-layout: layouts/facile.njk
 title: Decoder
 eleventyNavigation:
   key: Decoder
-  parent: Tools
   order: 4
 ---
 

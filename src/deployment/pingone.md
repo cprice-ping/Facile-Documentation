@@ -1,9 +1,7 @@
 ---
-layout: layouts/facile.njk
 title: PingOne Configuration
 eleventyNavigation:
   key: PingOne Config
-  parent: Deployment
   order: 1
 ---
 

@@ -1,9 +1,7 @@
 ---
-layout: layouts/facile.njk
 title: Bespoke Deployment
 eleventyNavigation:
   key: Bespoke
-  parent: Deployment
   order: 3
 ---
 

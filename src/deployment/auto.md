@@ -1,9 +1,7 @@
 ---
-layout: layouts/facile.njk
 title: Automatic Deployment
 eleventyNavigation:
   key: Automatic
-  parent: Deployment
   order: 2
 ---
 

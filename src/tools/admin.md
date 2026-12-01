@@ -1,9 +1,7 @@
 ---
-layout: layouts/facile.njk
 title: Admin Consoles
 eleventyNavigation:
   key: Admin Consoles
-  parent: Tools
   order: 1
 ---
 

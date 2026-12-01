@@ -1,9 +1,7 @@
 ---
-layout: layouts/facile.njk
 title: Dashboard
 eleventyNavigation:
   key: Dashboard
-  parent: Tools
   order: 2
 ---
 
@@ -13,7 +11,7 @@ URL is dynamic -- `https://facile.pingidentity.cloud/dashboard/{releaseName}`
 
 `releaseName` is the release name you used in [Deployer](https://facile.pingidentity.cloud)
 
-**Note:** Dashboard is maintained to the current release of Facile - older instances may not work as things are added to it
+> Dashboard is maintained to the current release of Facile - older instances may not work as things are added to it
 
 #### Bespoke Dashboards
 

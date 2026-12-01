@@ -1,9 +1,7 @@
 ---
-layout: layouts/facile.njk
 title: PingOne Integration
 eleventyNavigation:
   key: PingOne
-  parent: Integration
   order: 1
 ---
 

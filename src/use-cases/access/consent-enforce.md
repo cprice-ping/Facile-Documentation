@@ -1,9 +1,7 @@
 ---
-layout: layouts/facile.njk
 title: Consent Enforcement App
 eleventyNavigation:
   key: Consent Enforcement
-  parent: Access
   order: 4
 ---
 

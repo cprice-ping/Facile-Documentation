@@ -1,9 +1,7 @@
 ---
-layout: layouts/facile.njk
 title: Headers
 eleventyNavigation:
   key: Headers
-  parent: Access
   order: 1
 ---
 

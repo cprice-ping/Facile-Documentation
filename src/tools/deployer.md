@@ -1,9 +1,7 @@
 ---
-layout: layouts/facile.njk
 title: Deployer
 eleventyNavigation:
   key: Deployer
-  parent: Tools
   order: 2
 ---
 

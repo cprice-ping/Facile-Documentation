@@ -1,9 +1,7 @@
 ---
-layout: layouts/facile.njk
 title: Widget - Flow
 eleventyNavigation:
   key: Widget - Flow
-  parent: Tools
   order: 6
 ---
 

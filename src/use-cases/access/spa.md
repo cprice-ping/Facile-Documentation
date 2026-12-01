@@ -1,9 +1,7 @@
 ---
-layout: layouts/facile.njk
 title: Single Page App
 eleventyNavigation:
   key: Single Page App
-  parent: Access
   order: 2
 ---
 

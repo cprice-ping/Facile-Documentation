@@ -1,9 +1,7 @@
 ---
-layout: layouts/facile.njk
 title: AuthN - Simple
 eleventyNavigation:
   key: Simple
-  parent: Authentication
   order: 1
 ---
 
