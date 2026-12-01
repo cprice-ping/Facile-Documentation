@@ -13,7 +13,9 @@ templateClass: tmpl-home
           Contents
         </div>
         <div class="modern-card-body">
-          {{ collections.all | eleventyNavigation | eleventyNavigationToHtml | safe }}
+          <nav>
+            {{ collections.all | eleventyNavigation | eleventyNavigationToHtml({ activeKey: eleventyNavigation.key, activeAnchorClass: "nav-active" }) | safe }}
+          </nav>
         </div>
       </div>
     </div>

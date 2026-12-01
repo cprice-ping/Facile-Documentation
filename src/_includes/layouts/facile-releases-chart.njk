@@ -9,7 +9,7 @@ layout: layouts/facile.njk
     <div class="col">
       <ul>
       {%- for release in collections.chart -%}
-        <li><a href='{{ release.url }}'>{{ release.data.title }}</a> - {{ release.data.page.date | htmlDateString }}</li>
+        <li><a href='{{ release.url | url }}'>{{ release.data.title }}</a> - {{ release.data.page.date | htmlDateString }}</li>
         <hr>
       {%- endfor -%}
       </ul>

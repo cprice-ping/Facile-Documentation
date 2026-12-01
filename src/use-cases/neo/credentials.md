@@ -18,7 +18,7 @@ Manual configuration of Davinci and the Davinci IK in PingFed is required.
 ### Davinci
 1. Open the **`{releaseName}` - Neo** PingOne Environment
 1. From that Env, Open the DV Console
-1. Import the <a href="/public/FacileIssueInternalAccessCred.json" download>Facile - Issue InternalAccess Cred</a> Flow
+1. Import the <a href="../../../public/FacileIssueInternalAccessCred.json" download>Facile - Issue InternalAccess Cred</a> Flow
 1. Add the DV Worker details to the P1 Verify Connector (you'll be asked for it on Import)
 1. Add the DV Worker details to Company Variables (`type` = "string") - `workerId` and `workerSecret`
     * **Note:** `type`="secret" doesn't work when base64 is needed for the CLIENT_SECRET_BASIC call - I've complained

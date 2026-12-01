@@ -1,6 +1,7 @@
 {
   "title": "Project Facile Documentation",
   "description": "Documentation site for Project Facile",
-  "url": "https://docs.facile.pingidentity.cloud",
+  "url": "https://cprice-ping.github.io/Facile-Documentation",
+  "author": "Chris Price",
   "image": "https://www.pingidentity.com/content/dam/ping-6-2-assets/topnav-json-configs/Ping-Logo-2.svg"
 }

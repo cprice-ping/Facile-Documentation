@@ -20,7 +20,7 @@ To manually install via Helm, run the following command:
 
 ### Deleting the Release
 
-Unlike [Auto-Deployment](./auto.md), Bespoke deployments need to be manually cleaned up.
+Unlike [Auto-Deployment](./auto/), Bespoke deployments need to be manually cleaned up.
 
 - **Helm:** `helm uninstall {releaseName}`
 - **PVCs:** `kubectl delete pvc --selector=app.kubernetes.io/instance={releaseName}`
