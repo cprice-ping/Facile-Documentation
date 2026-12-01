@@ -120,7 +120,7 @@
 The widget launches a Custom HTML Form from SK and validates the password using the PF AuthN API (also in SK),
 with the results of the SK flow delivering data in the <code>additionalProperties</code> claim of the Success response.</p>
 <p>The UX Flow is <code>CP - Facile - HTML Form</code></p>
-<p><img src="https://cdn.glitch.me/6f32d434-43ae-4e29-b7fe-c327613b6a03%2FSingularKeyFlow%202.png?v=1637295260902#flow" alt="Sample Flow"></p>
+<p><img src="/Facile-Documentation/public/singular-key-flow.png#flow" alt="Singular Key sample flow: a Variables node feeding a custom HTML form whose actions branch to checkUsernamePassword or initiatePasswordChange REST calls, ending in a JSON success response or custom error screens"></p>
 <h4>General Flows</h4>
 <p>You can point the IK to any flow -- the Widget will run it as part of a PF token request.
 Place the data that you want PF to have access to in the <code>additionalProperties</code> fields of a JSON Success step
