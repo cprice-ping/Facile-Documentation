@@ -54,8 +54,16 @@ The built site will be in the `build/` directory. The GitHub Pages path prefix i
 - `@11ty/eleventy-navigation` for the sidebar nav
 - `HtmlBasePlugin` (built-in) rewrites root-absolute URLs with the `pathPrefix`
 - Site metadata comes from `src/_data/site.json`, rendered by `src/_includes/partials/head.njk`
-- Bootstrap 5.3 (CDN) + a small custom stylesheet in `src/public/`
+- `InputPathToUrlTransformPlugin` rewrites relative Markdown links (`foo.md`) to final permalinks
+- No CSS framework — a hand-written "Andon Board" stylesheet in `src/public/facile-docs.css`; the design contract is [DESIGN.md](DESIGN.md) (fonts: Archivo + IBM Plex Mono via Google Fonts)
+- [Pagefind](https://pagefind.app/) search — the index is generated after the build (`pagefind --site build`); the dev server runs without it and pages fall back to nav-only
 
 ## Deployment
 
-This site automatically deploys to GitHub Pages via GitHub Actions when changes are pushed to the `main` branch.
+This site automatically deploys to GitHub Pages via GitHub Actions when changes are pushed to the `main` branch (pull requests get build checks only). The workflow lives at `.github/workflows/deploy-to-ghpages.yml`.
+
+## Maintainer docs
+
+- [ARCHITECTURE.md](ARCHITECTURE.md) — how this repo is structured, built, and deployed
+- [`.github/copilot-instructions.md`](.github/copilot-instructions.md) — conventions for AI-assisted edits
+- Product-side docs (the other Facile repos) start at `src/reference/architecture/maintainer-guide.md` in this repo
